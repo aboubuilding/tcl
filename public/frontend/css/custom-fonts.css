@@ -1,0 +1,250 @@
+/* ============================================
+   POLICE PRINCIPALE : KHUMB
+   Configuration complète
+============================================ */
+
+/* Import de la police Khumb depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Khumb:wght@300;400;500;600;700;800&display=swap');
+
+/* Import des polices de secours */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ============================================
+   VARIABLES GLOBALES
+============================================ */
+:root {
+    /* Polices */
+    --font-primary: 'Khumb', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-secondary: 'Playfair Display', 'Georgia', 'Times New Roman', serif;
+
+    /* Tailles de police */
+    --text-xs: 0.75rem;     /* 12px */
+    --text-sm: 0.875rem;    /* 14px */
+    --text-base: 1rem;      /* 16px */
+    --text-lg: 1.125rem;    /* 18px */
+    --text-xl: 1.25rem;     /* 20px */
+    --text-2xl: 1.5rem;     /* 24px */
+    --text-3xl: 1.875rem;   /* 30px */
+    --text-4xl: 2.25rem;    /* 36px */
+    --text-5xl: 3rem;       /* 48px */
+
+    /* Poids de police */
+    --font-light: 300;
+    --font-normal: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+    --font-extrabold: 800;
+
+    /* Espacement des lettres */
+    --letter-spacing-tight: -0.02em;
+    --letter-spacing-normal: 0;
+    --letter-spacing-wide: 0.05em;
+
+    /* Hauteur de ligne */
+    --leading-tight: 1.2;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.75;
+}
+
+/* ============================================
+   APPLICATION GLOBALE DE LA POLICE
+============================================ */
+
+/* Application à tous les éléments */
+*,
+*::before,
+*::after {
+    font-family: var(--font-primary);
+}
+
+/* Corps de page */
+body {
+    font-family: var(--font-primary);
+    font-size: var(--text-base);
+    font-weight: var(--font-normal);
+    line-height: var(--leading-normal);
+    color: #2c3e50;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Titres avec police secondaire (optionnel) */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-primary); /* Ou utilisez --font-secondary pour un style différent */
+    font-weight: var(--font-bold);
+    line-height: var(--leading-tight);
+    margin-bottom: 0.5rem;
+}
+
+/* Classes utilitaires pour les polices */
+.font-primary {
+    font-family: var(--font-primary) !important;
+}
+
+.font-secondary {
+    font-family: var(--font-secondary) !important;
+}
+
+/* Poids de police */
+.font-light { font-weight: var(--font-light) !important; }
+.font-normal { font-weight: var(--font-normal) !important; }
+.font-medium { font-weight: var(--font-medium) !important; }
+.font-semibold { font-weight: var(--font-semibold) !important; }
+.font-bold { font-weight: var(--font-bold) !important; }
+.font-extrabold { font-weight: var(--font-extrabold) !important; }
+
+/* Tailles de police */
+.text-xs { font-size: var(--text-xs) !important; }
+.text-sm { font-size: var(--text-sm) !important; }
+.text-base { font-size: var(--text-base) !important; }
+.text-lg { font-size: var(--text-lg) !important; }
+.text-xl { font-size: var(--text-xl) !important; }
+.text-2xl { font-size: var(--text-2xl) !important; }
+.text-3xl { font-size: var(--text-3xl) !important; }
+.text-4xl { font-size: var(--text-4xl) !important; }
+.text-5xl { font-size: var(--text-5xl) !important; }
+
+/* Espacement des lettres */
+.tracking-tight { letter-spacing: var(--letter-spacing-tight) !important; }
+.tracking-normal { letter-spacing: var(--letter-spacing-normal) !important; }
+.tracking-wide { letter-spacing: var(--letter-spacing-wide) !important; }
+
+/* Hauteur de ligne */
+.leading-tight { line-height: var(--leading-tight) !important; }
+.leading-normal { line-height: var(--leading-normal) !important; }
+.leading-relaxed { line-height: var(--leading-relaxed) !important; }
+
+/* ============================================
+   OPTIMISATIONS POUR NAVIGATEURS
+============================================ */
+
+/* Amélioration du rendu sur Firefox */
+@-moz-document url-prefix() {
+    body {
+        font-weight: var(--font-normal);
+    }
+}
+
+/* Amélioration du rendu sur Safari */
+@media not all and (min-resolution:.001dpcm) {
+    @supports (-webkit-appearance:none) {
+        body {
+            font-weight: var(--font-normal);
+        }
+    }
+}
+
+/* ============================================
+   RESPONSIVE - AJUSTEMENT DES POLICES
+============================================ */
+
+/* Tablettes */
+@media (max-width: 768px) {
+    :root {
+        --text-base: 0.9375rem;  /* 15px */
+        --text-lg: 1rem;          /* 16px */
+        --text-xl: 1.125rem;      /* 18px */
+        --text-2xl: 1.25rem;      /* 20px */
+        --text-3xl: 1.5rem;       /* 24px */
+        --text-4xl: 1.875rem;     /* 30px */
+        --text-5xl: 2.25rem;      /* 36px */
+    }
+}
+
+/* Mobiles */
+@media (max-width: 576px) {
+    :root {
+        --text-base: 0.875rem;    /* 14px */
+        --text-lg: 1rem;          /* 16px */
+        --text-xl: 1.125rem;      /* 18px */
+        --text-2xl: 1.25rem;      /* 20px */
+        --text-3xl: 1.375rem;     /* 22px */
+        --text-4xl: 1.5rem;       /* 24px */
+        --text-5xl: 1.875rem;     /* 30px */
+    }
+}
+
+/* ============================================
+   CLASSES SPÉCIFIQUES POUR LE TRIBUNAL
+============================================ */
+
+/* Texte de loi / citations juridiques */
+.legal-text {
+    font-family: var(--font-primary);
+    font-weight: var(--font-medium);
+    font-size: var(--text-sm);
+    line-height: var(--leading-relaxed);
+    color: #4a5568;
+}
+
+/* Numéros de dossier */
+.case-number {
+    font-family: var(--font-primary);
+    font-weight: var(--font-bold);
+    font-size: var(--text-base);
+    letter-spacing: var(--letter-spacing-wide);
+    color: var(--primary-color);
+}
+
+/* Dates et métadonnées */
+.meta-text {
+    font-family: var(--font-primary);
+    font-weight: var(--font-normal);
+    font-size: var(--text-xs);
+    color: #718096;
+}
+
+/* Citations */
+.quote-text {
+    font-family: var(--font-primary);
+    font-weight: var(--font-medium);
+    font-size: var(--text-lg);
+    line-height: var(--leading-relaxed);
+    font-style: italic;
+}
+
+/* Boutons */
+.btn, button {
+    font-family: var(--font-primary);
+    font-weight: var(--font-semibold);
+    letter-spacing: var(--letter-spacing-wide);
+}
+
+/* Navigation */
+.nav-link, .menu-item {
+    font-family: var(--font-primary);
+    font-weight: var(--font-medium);
+}
+
+/* Formulaires */
+input, textarea, select, .form-control {
+    font-family: var(--font-primary);
+    font-weight: var(--font-normal);
+}
+
+/* Footer */
+.footer {
+    font-family: var(--font-primary);
+}
+
+.footer p, .footer li {
+    font-weight: var(--font-normal);
+}
+
+/* ============================================
+   UTILITAIRES DE CHARGEMENT
+============================================ */
+
+/* Anti-FOUT (Flash of Unstyled Text) */
+.font-loading {
+    font-display: swap;
+}
+
+/* Support des polices variables (si disponibles) */
+@supports (font-variation-settings: normal) {
+    body {
+        font-family: 'Khumb', var(--font-primary);
+        font-variation-settings: 'wght' 400;
+    }
+}
